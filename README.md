@@ -21,3 +21,7 @@ The `VITE_` environment variable is included in the client-side bundle. Restrict
 
 - `yarn build` creates the production build in `dist`.
 - `yarn preview` serves the production build locally.
+
+## Deployment
+
+The Vite base path is configured for `/VectorTilePoints/`. Upload the contents of `dist` to that path so the application and Cesium static assets are served together. If deploying to a different path, update `base` in `vite.config.js`.

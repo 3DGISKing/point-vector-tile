@@ -5,10 +5,12 @@ import { viteStaticCopy } from "vite-plugin-static-copy";
 
 const cesiumSource = "node_modules/cesium/Build/Cesium";
 const cesiumBaseUrl = "cesiumStatic";
+const base = "/VectorTilePoints/";
 
 export default defineConfig({
+    base,
     define: {
-        CESIUM_BASE_URL: JSON.stringify(`/${cesiumBaseUrl}`)
+        CESIUM_BASE_URL: JSON.stringify(`${base}${cesiumBaseUrl}/`)
     },
     plugins: [
         viteStaticCopy({
